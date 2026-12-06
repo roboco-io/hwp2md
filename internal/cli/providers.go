@@ -18,7 +18,7 @@ type providerInfo struct {
 var providers = []providerInfo{
 	{
 		Name:         "anthropic",
-		DefaultModel: "claude-sonnet-4-20250514",
+		DefaultModel: "claude-sonnet-4-6",
 		EnvKey:       "ANTHROPIC_API_KEY",
 		Description:  "Anthropic Claude API",
 	},

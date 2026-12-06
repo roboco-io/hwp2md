@@ -204,7 +204,7 @@ hwp2md convert document.hwpx --llm --model llama3.2 --base-url http://localhost:
 
 | 프로바이더 | 기본 모델 | 설명 |
 |------------|-----------|------|
-| `anthropic` | claude-sonnet-4-20250514 | Anthropic Claude |
+| `anthropic` | claude-sonnet-4-6 | Anthropic Claude |
 | `openai` | gpt-4o-mini | OpenAI GPT (Azure, Bedrock 호환) |
 | `gemini` | gemini-1.5-flash | Google Gemini |
 | `upstage` | solar-pro | Upstage Solar |
