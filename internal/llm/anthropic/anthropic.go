@@ -15,8 +15,8 @@ import (
 )
 
 const (
-	// DefaultModel is the default Anthropic model (Claude Sonnet 4.5).
-	DefaultModel = "claude-sonnet-4-5-20250929"
+	// DefaultModel is the default Anthropic model (Claude Sonnet 4.6).
+	DefaultModel = "claude-sonnet-4-6"
 	// ProviderName is the provider identifier.
 	ProviderName = "anthropic"
 )

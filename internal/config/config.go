@@ -52,7 +52,7 @@ func DefaultConfig() *Config {
 			},
 			"anthropic": {
 				APIKey:    "${ANTHROPIC_API_KEY}",
-				Model:     "claude-sonnet-4-20250514",
+				Model:     "claude-sonnet-4-6",
 				MaxTokens: 4096,
 			},
 			"gemini": {
